@@ -1,3 +1,8 @@
+### [Refaceted Snub Cube](https://github.com/GorgeousOne/papercraft/blob/more-models/examples/geometric-models/snub_cube.craft)
+<img width="300" alt="snub cube" src="https://github.com/user-attachments/assets/85e68625-333d-4330-8940-4b14f92f010f" />
+
+by GorgeousOne, design by [Robert Webb](https://www.software3d.com/NobleSnub.php)
+
 ### [Compound of 4 Cubes](https://github.com/GorgeousOne/papercraft/blob/more-models/examples/geometric-models/4_cubes_compound.craft)
 <img width="300" alt="four star" src="https://github.com/user-attachments/assets/834f792e-6604-41ff-9304-0a02b0e87afb" />
 
